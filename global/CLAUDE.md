@@ -7,5 +7,5 @@ Every project has a short `STATUS.md` in its root (a hook creates a blank one in
 - **When a hook says USAGE WARNING or the context is large**, update `STATUS.md` fully FIRST, before doing anything else, then tell the user to run /compact or start a fresh session.
 - Keep it under about 60 lines, plain words, newest facts at the top. Sections: `Now` (what is being worked on), `Done recently`, `Next`, `Decisions` (with why), `Open problems`, `Don't forget` (traps, rules the user gave, commands to run/test).
 - Do not copy code into it. Point to files and commit hashes instead.
-- Never put secrets, keys or passwords in it.
+- Never put secrets, keys or passwords in it, and no emails, phone numbers or other personal details.
 - `STATUS.md` is the rolling log. A `HANDOFF.md` is a one-off write-up and is not updated each task.
